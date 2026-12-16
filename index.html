@@ -150,7 +150,7 @@ const M = [
 ];
 const $ = (i) => document.getElementById(i);
 const card = (m) => `<article class="card">
-  <div class="thumb" data-open="${m.id}"><img src="img/${m.id}/1.jpg?v=4" alt="Primera página de ${m.title}" width="${m.w}" height="${m.h}" loading="lazy"></div>
+  <div class="thumb" data-open="${m.id}"><img src="img/${m.id}/1.jpg?v=4" alt="Primera página de ${m.title}" width="${m.w}" height="${m.h}"></div>
   <div class="body"><span class="meta">${m.n} ${m.unit} · ${m.fmt} y PDF</span><h3>${m.title}</h3><p>${m.desc}</p>
   <div class="acts"><button type="button" data-open="${m.id}">${m.kind === 'pres' ? '▶ Presentar' : '▶ Ver'}</button>
   <button type="button" class="ghost dl" data-dl="${m.src}" data-name="${m.file}.${m.ext}">⬇ ${m.fmt}</button>
