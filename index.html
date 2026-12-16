@@ -85,7 +85,7 @@ section.list .lead{color:var(--soft);margin:0 0 26px}
   <section class="list" id="documentos">
     <div class="wrap">
       <h2>Documentos</h2>
-      <p class="lead">Programa, dossier del taller con fichas para rellenar y guía de consulta.</p>
+      <p class="lead">Programa de formación del curso.</p>
       <div class="grid" id="g-docs"></div>
       <p class="note" id="dlnote" hidden>Las descargas están disponibles al abrir este portal desde Claude. Aquí puedes ver todos los materiales en el visor.</p>
     </div>
@@ -147,8 +147,6 @@ const M = [
   { id: 'dano-salud', kind: 'pres', title: 'Daño en la salud', desc: 'Contingencias comunes y profesionales, proceso de atención ante una contingencia común y ante un accidente laboral en Osakidetza, enfermedad profesional y circuito de sospecha.', n: 20, unit: 'diapositivas', w: 1467, h: 825, file: 'Dano_en_la_salud_CCOO', src: '/_blob/9218448aff0c24b422e78cb21eb847f8', ext: 'pptx', fmt: 'PowerPoint' },
   { id: 'embarazo', kind: 'pres', title: 'Embarazo de riesgo y riesgo durante el embarazo', desc: 'Protocolo de actuación en Osakidetza: diferencia entre las dos situaciones, circuito de protección, papel de Mutualia y actuación de la delegada sindical.', n: 11, unit: 'diapositivas', w: 1467, h: 825, file: 'Embarazo_de_riesgo_y_riesgo_durante_el_embarazo_CCOO', src: '/_blob/a575b3ec4c762d5436e299c2a317f8fa', ext: 'pptx', fmt: 'PowerPoint' },
   { id: 'programa', kind: 'doc', title: 'Programa de formación', desc: 'Ficha del curso, objetivos, contenidos por bloques, metodología y resultado esperado (12 horas).', n: 4, unit: 'páginas', w: 827, h: 1169, file: 'PROGRAMA_DE_FORMACION_CCOO', src: '/_blob/66ac1840ea147441c4f35f343a0a5bd5', ext: 'docx', fmt: 'Word' },
-  { id: 'taller', kind: 'doc', title: 'Taller práctico: de la consulta a la resolución', desc: 'Ejercicio en grupos con 10 supuestos, pasos del delegado o delegada, plazos, referencias, fichas F1 a F8, claves para la persona formadora y guía de acción sindical.', n: 38, unit: 'páginas', w: 827, h: 1169, file: 'Taller_practico_salud_laboral_CCOO', src: '/_blob/3ed5cbbe3584eb382a047d4f6163a88f', ext: 'docx', fmt: 'Word' },
-  { id: 'guia', kind: 'doc', title: 'Guía de consulta', desc: 'Qué preguntar, qué pedir y a quién dirigirse ante 10 tipos de consulta de salud laboral.', n: 4, unit: 'páginas', w: 827, h: 1169, file: 'Guia_de_consulta_CCOO', src: '/_blob/5af722d008157b052f236f75141c6d66', ext: 'docx', fmt: 'Word' },
 ];
 const $ = (i) => document.getElementById(i);
 const card = (m) => `<article class="card">
