@@ -147,12 +147,12 @@ const M = [
   { id: 'dano-salud', kind: 'pres', title: 'Daño en la salud', desc: 'Contingencias comunes y profesionales, proceso de atención ante una contingencia común y ante un accidente laboral en Osakidetza, enfermedad profesional y circuito de sospecha.', n: 20, unit: 'diapositivas', w: 1467, h: 825, file: 'Dano_en_la_salud_CCOO', src: '/_blob/9218448aff0c24b422e78cb21eb847f8', ext: 'pptx', fmt: 'PowerPoint' },
   { id: 'embarazo', kind: 'pres', title: 'Embarazo de riesgo y riesgo durante el embarazo', desc: 'Protocolo de actuación en Osakidetza: diferencia entre las dos situaciones, circuito de protección, papel de Mutualia y actuación de la delegada sindical.', n: 11, unit: 'diapositivas', w: 1467, h: 825, file: 'Embarazo_de_riesgo_y_riesgo_durante_el_embarazo_CCOO', src: '/_blob/a575b3ec4c762d5436e299c2a317f8fa', ext: 'pptx', fmt: 'PowerPoint' },
   { id: 'violencia', kind: 'pres', title: 'Violencia en el trabajo en Osakidetza', desc: 'Guía básica de actuación: violencia externa e interna, circuito de actuación, papel de la persona afectada, el mando y la UBP, protocolos PT-AT02_03, PT-VG05_02 y P-PRL15, y notificación de agresiones.', n: 20, unit: 'diapositivas', w: 1467, h: 825, file: 'Violencia_en_el_trabajo_Osakidetza_CCOO', src: '/_blob/a740ee7a7e21fac8ec5e204457d7b3b2', ext: 'pptx', fmt: 'PowerPoint' },
-  { id: 'eskerrik-asko', kind: 'pres', title: 'Eskerrik Asko', desc: 'Diapositiva de cierre del curso.', n: 1, unit: 'diapositiva', w: 1467, h: 825, file: 'Eskerrik_Asko_CCOO', src: '/_blob/aba9c23e3656db8ca00fbb2ed28cf609', ext: 'pptx', fmt: 'PowerPoint' },
+  { id: 'eskerrik-asko', kind: 'pres', title: 'Eskerrik Asko', desc: 'Diapositiva de cierre del curso.', n: 1, unit: 'diapositiva', w: 1467, h: 825, file: 'Eskerrik_Asko_CCOO', src: '/_blob/b556e2463ae0eb8435bcb30a53548d2d', ext: 'pptx', fmt: 'PowerPoint' },
   { id: 'programa', kind: 'doc', title: 'Programa de formación', desc: 'Ficha del curso, objetivos, contenidos por bloques, metodología y resultado esperado (12 horas).', n: 4, unit: 'páginas', w: 827, h: 1169, file: 'PROGRAMA_DE_FORMACION_CCOO', src: '/_blob/66ac1840ea147441c4f35f343a0a5bd5', ext: 'docx', fmt: 'Word' },
 ];
 const $ = (i) => document.getElementById(i);
 const card = (m) => `<article class="card">
-  <div class="thumb" data-open="${m.id}"><img src="img/${m.id}/1.jpg?v=4" alt="Primera página de ${m.title}" width="${m.w}" height="${m.h}"></div>
+  <div class="thumb" data-open="${m.id}"><img src="img/${m.id}/1.jpg?v=5" alt="Primera página de ${m.title}" width="${m.w}" height="${m.h}"></div>
   <div class="body"><span class="meta">${m.n} ${m.unit} · ${m.fmt} y PDF</span><h3>${m.title}</h3><p>${m.desc}</p>
   <div class="acts"><button type="button" data-open="${m.id}">${m.kind === 'pres' ? '▶ Presentar' : '▶ Ver'}</button>
   <button type="button" class="ghost dl" data-dl="${m.src}" data-name="${m.file}.${m.ext}">⬇ ${m.fmt}</button>
@@ -191,9 +191,9 @@ function open(id) {
   cur = m; last = document.activeElement;
   $('vt').textContent = m.title;
   V.classList.toggle('doc', m.kind === 'doc');
-  tr.innerHTML = Array.from({ length: m.n }, (_, i) => `<figure><img src="img/${m.id}/${i + 1}.jpg?v=4" alt="${m.unit === 'diapositivas' ? 'Diapositiva' : 'Página'} ${i + 1} de ${m.n}" width="${m.w}" height="${m.h}" loading="${i < 2 ? 'eager' : 'lazy'}"></figure>`).join('');
+  tr.innerHTML = Array.from({ length: m.n }, (_, i) => `<figure><img src="img/${m.id}/${i + 1}.jpg?v=5" alt="${m.unit === 'diapositivas' ? 'Diapositiva' : 'Página'} ${i + 1} de ${m.n}" width="${m.w}" height="${m.h}" loading="${i < 2 ? 'eager' : 'lazy'}"></figure>`).join('');
   $('hint').hidden = m.kind !== 'pres';
-  $('thumbs').innerHTML = Array.from({ length: m.n }, (_, i) => `<button type="button" data-go="${i}" aria-label="Ir a ${m.unit === 'diapositivas' ? 'la diapositiva' : 'la página'} ${i + 1}"><img src="img/${m.id}/${i + 1}.jpg?v=4" alt="" loading="lazy" width="${m.w}" height="${m.h}"><span>${i + 1}</span></button>`).join('');
+  $('thumbs').innerHTML = Array.from({ length: m.n }, (_, i) => `<button type="button" data-go="${i}" aria-label="Ir a ${m.unit === 'diapositivas' ? 'la diapositiva' : 'la página'} ${i + 1}"><img src="img/${m.id}/${i + 1}.jpg?v=5" alt="" loading="lazy" width="${m.w}" height="${m.h}"><span>${i + 1}</span></button>`).join('');
   V.classList.add('on'); document.body.style.overflow = 'hidden';
   tr.scrollTo(0, 0); count(); tr.focus();
   if (location.hash !== '#' + id) history.replaceState(null, '', '#' + id);
@@ -255,7 +255,7 @@ async function save(b) {
   } finally { b.disabled = false; }
 }
 // Fuera de Claude (por ejemplo, GitHub Pages): descarga directa desde la carpeta docs/
-const direct = (b) => { const a = document.createElement('a'); a.href = 'docs/' + b.dataset.name + '?v=4'; a.download = b.dataset.name; document.body.appendChild(a); a.click(); a.remove(); };
+const direct = (b) => { const a = document.createElement('a'); a.href = 'docs/' + b.dataset.name + '?v=5'; a.download = b.dataset.name; document.body.appendChild(a); a.click(); a.remove(); };
 const use = window.claude && window.claude.use;
 if (use) {
   window.claude.use('downloads').then((d) => {
