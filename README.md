@@ -20,6 +20,7 @@ Abre `index.html` en el navegador (o publica el repositorio con GitHub Pages) pa
 | Daño en la salud (20 diapositivas) | PowerPoint · PDF | `docs/Dano_en_la_salud_CCOO` |
 | Embarazo de riesgo y riesgo durante el embarazo (11 diapositivas) | PowerPoint · PDF | `docs/Embarazo_de_riesgo_y_riesgo_durante_el_embarazo_CCOO` |
 | Violencia en el trabajo en Osakidetza (20 diapositivas) | PowerPoint · PDF | `docs/Violencia_en_el_trabajo_Osakidetza_CCOO` |
+| Eskerrik Asko (1 diapositiva) | PowerPoint · PDF | `docs/Eskerrik_Asko_CCOO` |
 | Programa de formación (4 páginas) | Word · PDF | `docs/PROGRAMA_DE_FORMACION_CCOO` |
 | Taller práctico: de la consulta a la resolución (38 páginas) | Word · PDF | `docs/Taller_practico_salud_laboral_CCOO` |
 | Guía de consulta (4 páginas) | Word · PDF | `docs/Guia_de_consulta_CCOO` |
